@@ -1,0 +1,10 @@
+[*]
+../../..
+../../
+../../client/connect.ts
+../../server/registry/index.ts
+@utils/**
+../../serverRegistry.ts
+../../utils/**
+../cli-client/registry.ts
+../utils/**
